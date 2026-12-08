@@ -1,0 +1,130 @@
+# ---------------- Frozen Sword ----------------
+# item_model of the sword that freezes people
+item-model: "minecraft:frozen_sword"
+# how long the freeze lasts, in seconds
+freeze-seconds: 5
+# sweeping + crit particles on hit
+particles: true
+
+# ---------------- Death Mace ----------------
+mace-item-model: "minecraft:death_mace"
+# right-click while looking up: teleport this many blocks up (stops lower if there is a ceiling)
+mace-teleport-blocks: 30
+mace-teleport-cooldown-seconds: 30
+# how far up you must look (degrees, negative = up). -45 means at least 45 degrees upward
+mace-look-up-pitch: -45
+# blindness given to whoever you hit
+mace-blindness-seconds: 3
+# no fall damage for this many seconds after the teleport (0 = off). A 30 block fall would kill you.
+mace-no-fall-seconds: 6
+
+# ---------------- Breach swapping (both items) ----------------
+# if you switch away from the item (for example to a breach mace) and hit within this many ticks,
+# the hit still counts (20 ticks = 1 second)
+swap-leeway-ticks: 5
+
+# ---------------- Particle trails (while holding the item) ----------------
+sword-trail: true   # icy blue trail on the Frozen Sword
+mace-trail: true    # dark purple trail on the Death Mace
+trail-interval-ticks: 2
+# where the trail appears relative to you (tweak if it looks off the weapon)
+trail-forward: 0.9
+trail-up: 0.9
+trail-side: 0.5
+
+# ---------------- Golden Crown (netherite helmet) ----------------
+crown-item-model: "minecraft:golden_crown"
+# extra max health in HP (2 HP = 1 heart). 20 = +10 hearts. Applies to crowns given AFTER you change it.
+crown-extra-health: 20
+# regeneration level while worn (-1 = none, 0 = Regeneration I, 1 = Regeneration II)
+crown-regeneration-level: -1
+crown-trail: true
+# can players craft the crown? shape: I W G / S E S / D W N
+# I=iron helmet G=gold helmet D=diamond helmet N=netherite helmet W=wither skeleton skull S=nether star E=enchanted golden apple
+crown-craftable: true
+
+# ---------------- Warden Crossbow ----------------
+warden-crossbow-item-model: "minecraft:warden_crossbow"
+# damage of the sonic boom in HP (ignores armor). 14 = 7 hearts
+warden-crossbow-damage: 14
+warden-crossbow-range: 24
+warden-crossbow-knockback: 1.0
+warden-crossbow-darkness-seconds: 4
+# true = the beam goes through walls
+warden-crossbow-pierce-blocks: false
+# number of sonic booms per shot: 3 = center + one each side, 1 = single beam
+warden-crossbow-beams: 3
+warden-crossbow-spread-degrees: 10
+# seconds between sonic boom volleys (arrows always fire; sonic booms only when off cooldown)
+warden-crossbow-cooldown-seconds: 30
+# explosion where the beam lands (never breaks blocks, no fire). 0 = off
+warden-crossbow-explosion-power: 3
+warden-crossbow-explode-on-entity: true
+# does the explosion push/launch entities? false = damage only, no knockback or launching
+warden-crossbow-explosion-knockback: false
+
+# ---------------- Wither Sword ----------------
+wither-sword-item-model: "minecraft:wither_sword"
+# Soul Relentless: after this many consecutive hits on a grounded target, every hit is a critical
+wither-sword-combo-hits: 3
+# max seconds between hits before the combo resets
+wither-sword-combo-window-seconds: 3.0
+wither-sword-crit-multiplier: 1.5
+# Phantom Shroud (right-click): invisible to other players for this long, then the cooldown starts
+wither-sword-shroud-seconds: 6
+wither-sword-cooldown-seconds: 30
+# true = your first hit while shrouded reveals you
+wither-sword-shroud-breaks-on-hit: true
+wither-sword-wither-seconds: 3
+wither-sword-wither-level: 2
+wither-sword-slowness-seconds: 3
+wither-sword-slowness-level: 2
+wither-sword-trail: true
+
+# ---------------- Wither Katana ----------------
+# every value here can be edited while the server runs; the file reloads by itself (or /frozenfreeze reload)
+wither-katana-enabled: true
+# any model whose name starts with "wither_katana" counts as the katana (so the other designs work too)
+wither-katana-item-model: "minecraft:wither_katana_1"
+# can players craft the katana? shape: R W R / B H B / R W R
+# R=wither rose W=wither skeleton skull B=beacon H=heavy core
+wither-katana-craftable: true
+# --- item attributes (written into the item when it is given: re-give with /witherkatana after changing) ---
+# total attack damage in HP shown on the item (netherite sword = 8). 9 = 4.5 hearts
+wither-katana-attack-damage: 9
+# attack speed (netherite sword = 1.6, higher = faster swings)
+wither-katana-attack-speed: 1.8
+# extra max health in HP while held (2 HP = 1 heart). 0 = none
+wither-katana-extra-health: 0
+# movement speed bonus in percent while held. 0 = none, 15 = +15%
+wither-katana-move-speed-percent: 0
+# --- effects while the katana is in your main hand (live: changes apply right away) ---
+# -1 = none, 0 = level I, 1 = level II, 2 = level III ...
+wither-katana-hold-speed-level: -1
+wither-katana-hold-strength-level: -1
+wither-katana-hold-regeneration-level: -1
+wither-katana-hold-resistance-level: -1
+wither-katana-hold-jump-level: -1
+wither-katana-hold-fire-resistance: false
+wither-katana-hold-night-vision: false
+# --- on every hit (live). 0 seconds = off ---
+wither-katana-hit-ignite-seconds: 0
+wither-katana-hit-wither-seconds: 0
+wither-katana-hit-wither-level: 1
+wither-katana-hit-slowness-seconds: 0
+wither-katana-hit-slowness-level: 1
+# percent of the damage you deal that heals you. 0 = off
+wither-katana-hit-lifesteal-percent: 0
+# flat extra damage on every hit in HP. 0 = off
+wither-katana-hit-bonus-damage: 0
+# --- Soul Flame (right-click): blue flame wave ---
+wither-katana-flame-enabled: true
+# damage in HP (ignores nothing, normal damage). 8 = 4 hearts
+wither-katana-flame-damage: 8
+wither-katana-flame-range: 10
+wither-katana-flame-width: 1.6
+wither-katana-flame-knockback: 0.5
+wither-katana-flame-ignite-seconds: 4
+wither-katana-flame-cooldown-seconds: 12
+# soul-fire particles around you while held
+wither-katana-trail: true

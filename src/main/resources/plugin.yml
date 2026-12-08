@@ -1,0 +1,48 @@
+name: FrozenFreeze
+version: 1.8.3
+main: com.frozen.freeze.FrozenFreeze
+api-version: '1.21'
+description: Frozen Sword freeze + icy trail, Death Mace abilities + dark trail.
+commands:
+  frozenfreeze:
+    description: Reload the FrozenFreeze config
+    usage: /frozenfreeze reload
+    permission: frozenfreeze.admin
+    aliases: [ff]
+  goldencrown:
+    description: Give the Golden Crown
+    usage: /goldencrown [give] <player>
+    permission: frozenfreeze.crown
+  wardencrossbow:
+    description: Give the Warden Crossbow
+    usage: /wardencrossbow [give] [player]
+    permission: frozenfreeze.crossbow
+  withersword:
+    description: Give the Wither Sword
+    usage: /withersword [give] [design 1-10] [player]
+    permission: frozenfreeze.withersword
+  witherkatana:
+    description: Give the Wither Katana
+    usage: /witherkatana [give] [player] | /witherkatana recipe
+  recipe:
+    description: Show a crafting recipe
+    usage: /recipe <crown|witherkatana>
+  crown:
+    description: Show how to craft the Crown
+    usage: /crown recipe
+permissions:
+  frozenfreeze.admin:
+    description: Allows /frozenfreeze reload
+    default: op
+  frozenfreeze.crossbow:
+    description: Allows giving the Warden Crossbow
+    default: op
+  frozenfreeze.withersword:
+    description: Allows giving the Wither Sword
+    default: op
+  frozenfreeze.witherkatana:
+    description: Allows giving the Wither Katana
+    default: op
+  frozenfreeze.crown:
+    description: Allows giving the Golden Crown
+    default: op
